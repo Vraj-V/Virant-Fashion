@@ -35,9 +35,11 @@ export default function Collections() {
                 <br />
                 {description[1]}
               </p>
+
               <Link className="mt-[19.25px] flex h-[65.044px] w-[212.644px] items-center justify-center bg-maroon-dark font-baskerville text-[21.264px] leading-[22.515px] font-bold text-white" to={to}>
                 SHOP NOW
               </Link>
+              
             </div>
           </article>
         ))}
