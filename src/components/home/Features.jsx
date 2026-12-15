@@ -2,6 +2,18 @@ import { asset } from '../../assets'
 import { FEATURES } from '../../data/home.js'
 
 export default function Features() {
+  /*
+    Components:
+    - img: Displays the icon for each feature.
+    
+    Data:
+    - FEATURES: An array of objects containing the title, text, icon, and layout information for each feature.
+    
+    Created By: Vraj
+    Created On: 2024-06-15
+    Updated By: Vraj
+    Updated On: 2024-06-15
+  */
   return (
     <section className="mb-[47px] flex h-[367px] gap-[98px] pt-[61px] pl-[40px]">
       {FEATURES.map(({ title, text, icon, iconBox, inner }) => (

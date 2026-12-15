@@ -4,6 +4,20 @@ import CropImage from '../common/CropImage.jsx'
 import { COLLECTIONS } from '../../data/home.js'
 
 export default function Collections() {
+  /*
+    Components:
+    - SectionHeading: Displays the section title with an underline.
+    - CropImage: Displays an image with a specified crop area.
+    - Link: Used for navigation to the collection pages.
+    
+    Data:
+    - COLLECTIONS: An array of objects containing the title, description, link, image, and crop information for each collection.
+    
+    Created By: Vraj
+    Created On: 2024-06-15
+    Updated By: Vraj
+    Updated On: 2024-06-15
+  */
   return (
     <section className="h-[868px] mb-[4px] px-[40px] pt-[42px]">
       <SectionHeading title="OUR COLLECTIONS" underline="underline-collections.svg" underlineWidth={341.683} />
