@@ -3,7 +3,23 @@ import SectionHeading from '../common/SectionHeading.jsx'
 import { asset } from '../../assets'
 import { KIDS_ITEMS } from '../../data/home.js'
 
+
+// KidsCollection displays a horizontal scrollable list of cards for the kids' collection, with a heading and a call-to-action button. Each card links to the kids' collection page and features an image and title of the item.
+
 export default function KidsCollection() {
+  /*
+    Components:
+    - SectionHeading: Displays the section title with an underline.
+    - Link: Used for navigation to the kids' collection page.
+    - img: Displays the image of each kids' item.
+    
+    Data:
+    - KIDS_ITEMS: An array of objects containing the title and image for each kids' item.
+    Created By: Vraj
+    Created On: 2024-06-15
+    Updated By: Vraj
+    Updated On: 2024-06-15
+  */
   return (
     <section className="mb-[46px] flex h-[768px] items-center overflow-hidden bg-maroon/[0.05] py-[85px] pl-[45px]">
       <div className="mr-[47px] w-[375px] flex-none">
