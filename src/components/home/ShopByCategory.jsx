@@ -11,6 +11,21 @@ const VISIBLE = 3 // fully visible cards at 1920px
 const MAX_INDEX = CATEGORIES.length - VISIBLE
 
 export default function ShopByCategory() {
+  /*
+    Components:
+    - SectionHeading: Displays the section title with an underline.
+    - CropImage: Displays an image with a specified crop area.
+    - Link: Used for navigation to the category pages.
+    
+    Data:
+    - CATEGORIES: An array of objects containing the title, image, and link for each category.
+    - CATEGORY_OVERLAY: An object containing the image and crop information for the overlay on each category card.
+    
+    Created By: Vraj
+    Created On: 2024-06-15
+    Updated By: Vraj
+    Updated On: 2024-06-15
+  */
   const [index, setIndex] = useState(0)
 
   return (

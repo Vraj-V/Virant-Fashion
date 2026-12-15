@@ -4,6 +4,21 @@ import CropImage from '../common/CropImage.jsx'
 import { CATEGORY_OVERLAY, MENSWEAR } from '../../data/home.js'
 
 export default function Menswear() {
+  /*
+    Components:
+    - SectionHeading: Displays the section title with an underline.
+    - CropImage: Displays an image with a specified crop area.
+    - Link: Used for navigation to the menswear page.
+    
+    Data:
+    - MENSWEAR: An array of objects containing the title, image, and crop information for each menswear item.
+    - CATEGORY_OVERLAY: An object containing the image and crop information for the overlay on each menswear item.
+    
+    Created By: Vraj
+    Created On: 2024-06-15
+    Updated By: Vraj
+    Updated On: 2024-06-15
+  */
   return (
     <section className="h-[1294px] mb-[20px] pt-[67px]">
       <SectionHeading

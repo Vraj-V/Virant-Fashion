@@ -5,6 +5,19 @@ import { PROMO_BANNER } from '../../data/home.js'
 // The "SHOP NOW" button is part of the banner picture, so a transparent link
 // is placed exactly over it (position in % of the 1920 x 745 banner).
 export default function PromoBanner({ banner = PROMO_BANNER }) {
+  /*
+    Components:
+    - Link: Used for navigation to the promo page.
+    - img: Displays the promo banner image.
+    
+    Data:
+    - PROMO_BANNER: An object containing the image, alt text, and call-to-action information for the promo banner.
+    
+    Created By: Vraj
+    Created On: 2024-06-15
+    Updated By: Vraj
+    Updated On: 2024-06-15
+  */
   const { image, alt, cta } = banner
 
   return (
