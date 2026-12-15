@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #800000;
+  --color-maroon-dark: #520000;
+  --color-maroon-deep: #410000;
+  --color-gray-text: #646464;
+
+  --font-abhaya: 'Abhaya Libre', serif;
+  --font-baskerville: 'Libre Baskerville', serif;
+  --font-jost: 'Jost', sans-serif;
+  --font-lexend: 'Lexend', sans-serif;
+}
+
+:root {
+  --design-width: 1920px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-1682.72px);
+  }
+}

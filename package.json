@@ -1,0 +1,27 @@
+{
+  "name": "vibrant-fashions",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "assets": "node scripts/fetch-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource/abhaya-libre": "^5.1.0",
+    "@fontsource/jost": "^5.1.0",
+    "@fontsource/lexend": "^5.1.0",
+    "@fontsource/libre-baskerville": "^5.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.3.5",
+    "vite": "^5.4.11"
+  }
+}
