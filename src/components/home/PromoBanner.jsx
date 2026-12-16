@@ -21,7 +21,7 @@ export default function PromoBanner({ banner = PROMO_BANNER }) {
   const { image, alt, cta } = banner
 
   return (
-    <section className="relative mb-[118px] h-[745px] overflow-hidden" aria-label="Trendy vacation wear">
+    <section className="relative mb-[118px] h-[745px] overflow-hidden" aria-label="Trendy vacation wear" data-no-hover-animation>
       <div className="absolute top-0 left-[-21px] h-[745px] w-[1941px] overflow-hidden">
         <img
           className="absolute top-[0.97%] left-[-36.06%] h-full w-[149.8%] max-w-none"
@@ -32,7 +32,8 @@ export default function PromoBanner({ banner = PROMO_BANNER }) {
 
       <Link
         to={cta.to}
-        className="absolute block cursor-pointer transition-colors duration-200 hover:bg-white/[0.12] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-white focus-visible:outline-offset-4"
+        className="absolute block cursor-pointer focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-white focus-visible:outline-offset-4"
+        data-button-motion
         aria-label={cta.label}
         style={{
           left: `${cta.box.left}%`,

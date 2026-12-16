@@ -17,7 +17,7 @@ export default function Features() {
   return (
     <section className="mb-[47px] flex h-[367px] gap-[98px] pt-[61px] pl-[40px]">
       {FEATURES.map(({ title, text, icon, iconBox, inner }) => (
-        <article key={title} className="relative h-[245px] w-[385.693px] flex-none overflow-hidden rounded-[12.129px] bg-white/[0.17] text-center text-black shadow-[0_0_20px_rgba(0,0,0,0.25)]">
+        <article key={title} data-hover-animation="lift" className="relative h-[245px] w-[385.693px] flex-none overflow-hidden rounded-[12.129px] bg-white/[0.17] text-center text-black shadow-[0_0_20px_rgba(0,0,0,0.25)]">
           <div
             className="absolute overflow-hidden"
             style={{ left: iconBox.left, top: iconBox.top, width: iconBox.w, height: iconBox.h }}

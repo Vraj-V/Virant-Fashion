@@ -1,7 +1,10 @@
 import { useEffect, useRef } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
+import { animate } from 'animejs'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
+import PageLoadIntro from './PageLoadIntro.jsx'
+import InteractionAnimations from './InteractionAnimations.jsx'
 
 const DESIGN_WIDTH = 1920
 
@@ -9,6 +12,7 @@ const DESIGN_WIDTH = 1920
 // down proportionally so every padding, gap and font size keeps its Figma ratio.
 export default function Layout() {
   const pageRef = useRef(null)
+  const routeContentRef = useRef(null)
   const { pathname } = useLocation()
 
   useEffect(() => {
@@ -25,11 +29,31 @@ export default function Layout() {
     window.scrollTo(0, 0)
   }, [pathname])
 
+  useEffect(() => {
+    const routeContent = routeContentRef.current
+    if (!routeContent || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
+
+    const animation = animate(routeContent, {
+      opacity: [0, 1],
+      y: [18, 0],
+      duration: 480,
+      ease: 'outCubic',
+    })
+
+    return () => animation.pause()
+  }, [pathname])
+
   return (
-    <div ref={pageRef} className="mx-auto w-[var(--design-width)] overflow-hidden">
-      <Header />
+    <div ref={pageRef} className="mx-auto w-[var(--design-width)] overflow-x-clip">
+      <PageLoadIntro />
+      <InteractionAnimations />
+      <div className="h-[155px]">
+        <Header />
+      </div>
       <main>
-        <Outlet />
+        <div key={pathname} ref={routeContentRef}>
+          <Outlet />
+        </div>
       </main>
       <Footer />
     </div>

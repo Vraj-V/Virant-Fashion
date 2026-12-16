@@ -18,8 +18,8 @@ export default function BrandMarquee() {
     Updated On: 2024-06-15
   */
   return (
-    <section className="mb-[137px] h-[59px] overflow-hidden" aria-label="Our brand partners">
-      <div className="ml-[-26px] flex w-max animate-[marquee_40s_linear_infinite] gap-[43.32px] motion-reduce:animate-none">
+    <section className="brand-marquee mb-[137px] h-[59px] overflow-hidden" aria-label="Our brand partners">
+      <div className="brand-marquee-track ml-[-26px] flex w-max animate-[marquee_40s_linear_infinite] gap-[43.32px] motion-reduce:animate-none">
         {COPIES.map((copy) => (
           <div key={copy} className="flex flex-none gap-[97.3px]" aria-hidden={copy > 0 ? 'true' : undefined}>
             {BRAND_LOGOS.map(({ file, width }) => (

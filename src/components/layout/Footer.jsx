@@ -8,7 +8,7 @@ function LinkList({ links }) {
     <ul className="mt-[34.2px] flex list-none flex-col gap-[15.68px] p-0">
       {links.map(({ label, to }) => (
         <li key={label}>
-          <Link to={to} className="flex h-[31px] items-start whitespace-nowrap font-jost text-[21.208px] leading-[31px] font-medium text-white">
+          <Link to={to} className="footer-text-link flex h-[31px] items-start whitespace-nowrap font-jost text-[21.208px] leading-[31px] font-medium text-white">
             <img className="mt-[7.7px] mr-[7.54px] h-[15.082px] w-[16.59px] object-cover" src={asset('footer-chevron.png')} alt="" />
             <span>{label}</span>
           </Link>
@@ -47,13 +47,13 @@ export default function Footer() {
               placeholder="Your email address"
               aria-label="Your email address"
             />
-            <button className="absolute top-0 left-[449.3px] h-[76.56px] w-[233.402px] cursor-pointer rounded-[62.566px] border-0 bg-white px-[58.201px] py-[23.28px] font-lexend text-[23.28px] leading-[29.101px] font-bold text-maroon-dark shadow-[0_2px_2.5px_rgba(0,0,0,0.25)]" type="submit">
+            <button className="cta-button absolute top-0 left-[449.3px] h-[76.56px] w-[233.402px] cursor-pointer rounded-[62.566px] border-0 bg-white px-[58.201px] py-[23.28px] font-lexend text-[23.28px] leading-[29.101px] font-bold text-maroon-dark shadow-[0_2px_2.5px_rgba(0,0,0,0.25)]" data-button-motion type="submit">
               Subscribe
             </button>
           </form>
           <div className="flex gap-[11.64px]">
             {SOCIALS.map(({ name, icon }) => (
-              <a key={name} href="#" aria-label={name} onClick={(e) => e.preventDefault()}>
+              <a key={name} className="social-icon-link" href="#" aria-label={name} onClick={(e) => e.preventDefault()}>
                 <img className="h-[58.201px] w-[58.201px]" src={asset(icon)} alt="" />
               </a>
             ))}
@@ -101,7 +101,7 @@ export default function Footer() {
               <p>
                 <strong>Mobile:</strong>
                 <br />
-                +91 97247 813373
+                <a className="text-inherit" href="tel:+9197247813373">+91 97247 813373</a>
               </p>
             </li>
             <li className="relative mt-[34.53px] pl-[40.29px] font-jost text-[21.208px] leading-[31px] font-medium">
@@ -109,7 +109,7 @@ export default function Footer() {
               <p>
                 <strong>Email:</strong>
                 <br />
-                info@mayurwebtech.com
+                <a className="text-inherit" href="mailto:info@mayurwebtech.com">info@mayurwebtech.com</a>
               </p>
             </li>
           </ul>

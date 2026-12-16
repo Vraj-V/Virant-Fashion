@@ -14,7 +14,7 @@ export default function Hero() {
     Updated On: 2024-06-15
   */
   return (
-    <section className="mb-[2px] h-[767px]" aria-label="End of season sale">
+    <section className="mb-[2px] h-[767px]" aria-label="End of season sale" data-no-hover-animation>
       <img className="h-full w-full object-cover" src={asset('hero.png')} alt="End of season sale preview, up to 50% off plus extra 10% off" />
     </section>
   )

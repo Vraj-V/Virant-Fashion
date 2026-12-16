@@ -38,7 +38,7 @@ export default function Menswear() {
               </div>
             </div>
             <h3 className="absolute top-[826px] right-0 left-0 text-center font-abhaya text-[55px] leading-[65px] font-bold text-white">{title}</h3>
-            <Link className="absolute top-[925px] left-[249.5px] flex h-[105px] w-[331px] items-center justify-center rounded-[24px] bg-maroon font-abhaya text-[42px] leading-[50px] font-bold text-white" to="/men">
+            <Link className="cta-button absolute top-[925px] left-[249.5px] flex h-[105px] w-[331px] items-center justify-center rounded-[24px] bg-maroon font-abhaya text-[42px] leading-[50px] font-bold text-white" data-button-motion to="/men">
               Shop Deals
             </Link>
           </article>

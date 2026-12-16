@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import SectionHeading from '../common/SectionHeading.jsx'
+import useHoverAutoScroll from '../../hooks/useHoverAutoScroll.js'
 import { asset } from '../../assets'
 import { KIDS_ITEMS } from '../../data/home.js'
 
@@ -7,6 +8,8 @@ import { KIDS_ITEMS } from '../../data/home.js'
 // KidsCollection displays a horizontal scrollable list of cards for the kids' collection, with a heading and a call-to-action button. Each card links to the kids' collection page and features an image and title of the item.
 
 export default function KidsCollection() {
+  const { scrollRef, onPointerEnter, onPointerLeave } = useHoverAutoScroll()
+
   /*
     Components:
     - SectionHeading: Displays the section title with an underline.
@@ -32,12 +35,17 @@ export default function KidsCollection() {
           variant="md"
         />
         <p className="mt-[34px] whitespace-nowrap font-jost text-[26.55px] leading-[38px] font-semibold text-black">Traditional Charm, Playful Style</p>
-        <Link className="mt-[34px] flex h-[69px] w-[246px] items-center justify-center rounded-[10px] bg-maroon font-jost text-[29.74px] leading-[43px] font-semibold whitespace-nowrap text-white" to="/kids">
+        <Link className="cta-button mt-[34px] flex h-[69px] w-[246px] items-center justify-center rounded-[10px] bg-maroon font-jost text-[29.74px] leading-[43px] font-semibold whitespace-nowrap text-white" data-button-motion to="/kids">
           Explore Now →
         </Link>
       </div>
 
-      <div className="flex min-w-0 flex-1 gap-[32px] overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div
+        ref={scrollRef}
+        className="flex min-w-0 flex-1 gap-[32px] overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        onPointerEnter={onPointerEnter}
+        onPointerLeave={onPointerLeave}
+      >
         {KIDS_ITEMS.map(({ title, image }) => (
           <Link key={title} to="/kids" className="w-[401px] flex-none">
             <img className="h-[530px] w-[401px] rounded-[28px] object-cover" src={asset(image)} alt="" />
